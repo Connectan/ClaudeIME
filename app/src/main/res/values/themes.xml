@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clay">#D97757</color>
+    <color name="clay_dark">#C6613F</color>
+    <color name="ivory">#FAF9F5</color>
+    <color name="ink">#141413</color>
+    <color name="ic_bg">#D97757</color>
+
+    <style name="Theme.ClaudeIME" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clay</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">@color/clay_dark</item>
+        <item name="colorPrimaryContainer">#F5E3DA</item>
+        <item name="colorOnPrimaryContainer">#3D1F12</item>
+        <item name="android:colorBackground">@color/ivory</item>
+        <item name="colorSurface">@color/ivory</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="android:statusBarColor">@color/ivory</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/ivory</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+</resources>

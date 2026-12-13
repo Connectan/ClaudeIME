@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ClaudeIME" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#D97757</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E08B6D</item>
+        <item name="colorPrimaryContainer">#4A2B1F</item>
+        <item name="colorOnPrimaryContainer">#F5E3DA</item>
+        <item name="android:colorBackground">#1F1E1D</item>
+        <item name="colorSurface">#1F1E1D</item>
+        <item name="colorOnSurface">#FAF9F5</item>
+        <item name="android:statusBarColor">#1F1E1D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#1F1E1D</item>
+        <item name="preferenceTheme">@style/PreferenceThemeOverlay</item>
+    </style>
+</resources>

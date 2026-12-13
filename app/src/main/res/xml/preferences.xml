@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="デザイン" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="theme"
+            app:title="テーマ"
+            app:defaultValue="auto"
+            app:entries="@array/theme_entries"
+            app:entryValues="@array/theme_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="key_borders" app:title="キーの枠線" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference
+            app:key="key_height"
+            app:title="キーボードの高さ (%)"
+            app:min="75"
+            android:max="135"
+            app:defaultValue="100"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false"
+            xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SwitchPreferenceCompat app:key="number_row" app:title="数字行（QWERTY）" app:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="キーボードの背景" app:iconSpaceReserved="false">
+        <Preference app:key="bg_pick" app:title="写真・動画を選ぶ" app:iconSpaceReserved="false" />
+        <SeekBarPreference
+            app:key="bg_brightness"
+            app:title="背景の明るさ (%)"
+            app:min="10"
+            android:max="100"
+            app:defaultValue="70"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false"
+            xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SeekBarPreference
+            app:key="bg_key_opacity"
+            app:title="キーの不透明度 (%)"
+            app:min="20"
+            android:max="100"
+            app:defaultValue="75"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false"
+            xmlns:android="http://schemas.android.com/apk/res/android" />
+        <Preference app:key="bg_clear" app:title="背景を削除" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="言語" app:iconSpaceReserved="false">
+        <MultiSelectListPreference
+            app:key="languages"
+            app:title="キーボードの言語"
+            app:dialogTitle="使う言語を選択"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="日本語入力" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="ja_layout"
+            app:title="日本語キーボード"
+            app:defaultValue="12key"
+            app:entries="@array/ja_layout_entries"
+            app:entryValues="@array/ja_layout_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="flick_only" app:title="フリック入力のみ" app:summary="同じキーの連打でかなを切り替えない（トグル入力オフ）" app:defaultValue="false" app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="toggle_timeout"
+            app:title="トグル入力の自動確定"
+            app:defaultValue="0"
+            app:entries="@array/toggle_entries"
+            app:entryValues="@array/toggle_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <SeekBarPreference
+            app:key="flick_sensitivity"
+            app:title="フリック判定距離 (dp)"
+            app:min="10"
+            android:max="40"
+            app:defaultValue="22"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false"
+            xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SwitchPreferenceCompat app:key="flick_hints" app:title="キーにフリックの文字を表示" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="fullwidth_space" app:title="スペースを全角で入力" app:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="変換・予測" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="prediction" app:title="予測変換" app:summary="入力途中で候補を表示し、確定後は次の言葉も予測" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="learning" app:title="学習変換" app:summary="選んだ候補を端末内で記憶し、次回から優先" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="emoji_suggest" app:title="絵文字の候補を表示" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <Preference app:key="user_dict" app:title="ユーザー辞書" app:summary="単語と読みを登録" app:iconSpaceReserved="false" />
+        <Preference app:key="clear_learning" app:title="学習履歴を消去" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="英語入力" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="glide" app:title="グライド入力" app:summary="キーをなぞって単語を入力" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="glide_trail" app:title="なぞった軌跡を表示" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="autocorrect" app:title="自動修正" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="autocap" app:title="自動大文字化" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="double_space" app:title="ダブルスペースでピリオド" app:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="操作" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="space_cursor" app:title="スペースキーでカーソル移動" app:summary="スペースを左右にスライド" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="delete_swipe" app:title="削除キーのスワイプで単語削除" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="key_popup" app:title="キー押下時のポップアップ" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="vibrate" app:title="キー操作時のバイブ" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference
+            app:key="vibrate_ms"
+            app:title="バイブの強さ (ms)"
+            app:min="3"
+            android:max="40"
+            app:defaultValue="12"
+            app:showSeekBarValue="true"
+            app:iconSpaceReserved="false"
+            xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SwitchPreferenceCompat app:key="sound" app:title="キー操作音" app:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="clipboard_history" app:title="クリップボード履歴" app:summary="コピーしたテキストを端末内に保存" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="voice" app:title="音声入力ボタン" app:summary="端末の音声認識サービスを利用（GMS不要の認識アプリでも可）" app:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="Claude API（任意）" app:iconSpaceReserved="false">
+        <EditTextPreference
+            app:key="claude_api_key"
+            app:title="Claude API キー"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="claude_model"
+            app:title="モデル"
+            app:defaultValue="claude-opus-5-5"
+            app:entries="@array/model_entries"
+            app:entryValues="@array/model_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="上部ボタン" app:iconSpaceReserved="false">
+        <Preference app:key="toolbar_order" app:title="上部ボタン" app:summary="並び順と、表示・非表示をアイコンで編集" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="ローカルAI（端末内・オフライン）" app:iconSpaceReserved="false">
+        <ListPreference
+            app:key="ai_engine"
+            app:title="アシストと翻訳に使うAI"
+            app:defaultValue="local"
+            app:entries="@array/ai_engine_entries"
+            app:entryValues="@array/ai_engine_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="local_ai_model"
+            app:title="ローカルAIのモデル"
+            app:iconSpaceReserved="false" />
+        <Preference app:key="local_ai_download" app:title="ローカルAIモデルをダウンロード" app:iconSpaceReserved="false" />
+        <Preference app:key="local_ai_import" app:title="モデルファイル（.gguf）を読み込む" app:summary="ダウンロード済みの GGUF ファイルを使う場合" app:iconSpaceReserved="false" />
+        <Preference app:key="local_ai_delete" app:title="ローカルAIモデルを削除" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="自動翻訳" app:iconSpaceReserved="false">
+        <Preference
+            app:key="translate_info"
+            app:title="使い方"
+            app:summary="候補バーの翻訳ボタン（文Aアイコン）で翻訳モード。キーボード上の欄に入力すると、入力欄には訳文が自動で入ります。Enterで確定、もう一度Enterで送信。翻訳は端末内のAIで行います（通信なし）。「アシストと翻訳に使うAI」で Claude API に切り替えることもできます。"
+            app:selectable="false"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="translate_model"
+            app:title="翻訳に使うモデル"
+            app:defaultValue="claude-haiku-5-5"
+            app:entries="@array/model_entries"
+            app:entryValues="@array/model_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+        <ListPreference
+            app:key="translate_delay"
+            app:title="翻訳するタイミング"
+            app:defaultValue="600"
+            app:entries="@array/translate_delay_entries"
+            app:entryValues="@array/translate_delay_values"
+            app:useSimpleSummaryProvider="true"
+            app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="情報" app:iconSpaceReserved="false">
+        <Preference app:key="about" app:title="Claude IME 2.0.0" app:summary="辞書: Mozc OSS 辞書 (BSD) / 絵文字: Unicode・CLDR / 英単語: FrequencyWords" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,27 @@
+# Gradle / Kotlin のキャッシュとビルド結果（app/ の 400MB 超はほぼここ）
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# PCごとの設定（SDKの場所＝ユーザー名が入る）
+local.properties
+
+# IDE
+.idea/
+*.iml
+
+# APK は Releases に添付する（65MB あるのでリポジトリには入れない）
+*.apk
+*.aab
+apk/
+
+# 辞書の元データ（Mozc dictionary_oss など約95MB・第三者配布物）
+# → 生成済みの app/src/main/assets/ は上げるので、そのままビルドできます
+_data/
+
+# 署名鍵・APIキーは絶対に上げない
+*.jks
+*.keystore
+keystore.properties

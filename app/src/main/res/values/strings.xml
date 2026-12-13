@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Claude IME</string>
+    <string name="settings_title">Claude IME 設定</string>
+    <string name="userdict_title">ユーザー辞書</string>
+    <string name="subtype_ja">日本語</string>
+    <string name="subtype_en">English</string>
+</resources>
