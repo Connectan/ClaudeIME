@@ -8,11 +8,11 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.connectan.claudeime"
+        applicationId = "io.github.claudeime"
         minSdk = 26
         targetSdk = 34
-        versionCode = 6
-        versionName = "2.1.1"
+        versionCode = 5
+        versionName = "2.1.0"
         // on-device AI ships native code for 64-bit ARM phones only (keeps the APK small)
         ndk { abiFilters += listOf("arm64-v8a") }
     }
